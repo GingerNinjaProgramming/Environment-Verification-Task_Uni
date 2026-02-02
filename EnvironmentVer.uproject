@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "{B2A3D953-4D98-AEEB-903F-C18DC443C96C}",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "EnvironmentVer",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ModelingToolsEditorMode",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		}
+	]
+}
